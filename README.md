@@ -499,7 +499,7 @@ Vite generates the production frontend build in `frontend/dist/`.
 
 ## 👀 OverView Diagram of Role-Based Leave Management System
 
-[![Architecture diagram of aman83verma/role-based-leave-management-system](https://gitdiagram.com/aman83verma/role-based-leave-management-system/diagram.png)](https://gitdiagram.com/aman83verma/role-based-leave-management-system?utm_source=readme&utm_medium=picture)
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aman83verma/role-based-leave-management-system?utm_source=readme&utm_medium=badge)
 
 ## 🔮 Future Enhancements
 
