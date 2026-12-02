@@ -497,6 +497,10 @@ npm run build
 
 Vite generates the production frontend build in `frontend/dist/`.
 
+## 👀 OverView Diagram of Role-Based Leave Management System
+
+[![Architecture diagram of aman83verma/role-based-leave-management-system](https://gitdiagram.com/aman83verma/role-based-leave-management-system/diagram.png)](https://gitdiagram.com/aman83verma/role-based-leave-management-system?utm_source=readme&utm_medium=picture)
+
 ## 🔮 Future Enhancements
 
 - Enforce backend role-based authorization for every protected API.
